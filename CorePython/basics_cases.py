@@ -114,28 +114,13 @@
 # operation
 # [ operation parameter can have values ‘+’ , ‘-’ , '*’ & ‘/’ .
 
-def calculator(a,b,operation):
-    if operation == '+':
-        return a + b
-    elif operation == '-':
-        return a - b
-    elif operation == '*':
-        return a * b
-    elif operation == '/':
-        if b == 0:
-            return "Error: Cannot divide by zero"
-        return a / b
-    else:
-        return "Invalid operation"
-    
-a = float(input("enter value of number 1: "))
-b = float(input("enter value of number 2: "))
-operator = input("enter operation '+' , '-' , '*' & '/' .: ")
-print(calculator(a,b,operator))
-# . Write a function that returns if is a prime number and
-# otherwise, using a loop.
-# Q9 is_prime(n) True n
-# False
+        # 5
+
+
+
+# . Write a function using a loop that returns if is a prime number True 
+# otherwise False,
+# Hint is_prime(n) True n
 # [Hint -
 # 1. We only check prime for 2 or numbers greater than 2. is the smallest
 # prime number.
@@ -149,7 +134,52 @@ print(calculator(a,b,operator))
 # For number we’ll check in range (2, 6) & it won’t get divided by any. So
 # is prime & we’ll return true for it. ]
 # 7 7
-# . Let’s create a “ ”. Given a secret number (already
+# 
+        # import math
+        # def is_prime():
+                    
+        #             while True :
+        #                 num = input("Enter a number (or 'Quit' to stop): ")
+        #                 if num.lower() == "quit":
+        #                     break
+        #                 try:
+        #                     num = int(num)
+        #                 except ValueError:
+        #                     print("Please enter a valid whole number.")
+        #                     continue
+
+        #                 if num <= 1:
+        #                     print("Not a prime number")
+        #                 elif num == 2:
+        #                     print("A prime number")
+        #                 elif num % 2 == 0:
+        #                     print("Not a prime number")
+        #                 else:
+        #                     for i in range(3, math.isqrt(num) + 1, 2):
+        #                         if num % i == 0:
+        #                             print("Not a prime number")
+        #                             break
+        #                     else:
+        #                         print("A prime number")
+        # # //is_prime()
+
+        # ##or 
+        # def is_prime2(n):
+        #     if n < 2:
+        #         return False
+
+        #     for i in range(2, n):
+        #         if n % i == 0:
+        #             return False
+
+        #     return True
+        # n=int(input("enter a number  : "))
+        # print(is_prime2(n))
+
+
+
+
+# .Let’s create a “ ”. Given a secret number (already
 # decided by you), write a program that asks the user to guess it and prints:
 # Q10 Number Guessing Game
 # •
@@ -158,4 +188,24 @@ print(calculator(a,b,operator))
 # "Too low" if the guess is below
 # •
 # "Correct!" if the guess matches
-# deepanjaligupta25@gmail.com
+def guess_number():
+    num= 30
+    while True:
+        guess= input("Input your number : or quit to exit  ")
+        if guess.lower()=="quit":
+                break
+        try:
+            guess=int(guess)
+        except ValueError:
+            print("Enter a whole number")
+            continue
+        if guess < num :
+                print("Too Low")
+        elif guess > num:
+                print("Too High")
+        else:
+                print("Correct")
+    
+guess_number()
+
+  
