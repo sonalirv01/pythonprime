@@ -152,11 +152,76 @@
     # word_lengths = {word: len(word) for word in words}
     # print(word_lengths)
 #or 
-words = ["apple", "banana", "kiwi", "cherry", "mango"]
-word_lengths = {}
+        # words = ["apple", "banana", "kiwi", "cherry", "mango"]
+        # word_lengths = {}
 
-for word in words:
-    word_lengths[word] = len(word)
+        # for word in words:
+        #     word_lengths[word] = len(word)
 
-print(word_lengths)
+        # print(word_lengths)
+
+# Write a program that takes a string from the user and prints the number of
+# spaces in the string
+        # text=input("Enter text: ");
+        # # print("number of spaces are : ",text.count(" "))
+        # count=0
+        # for char in text :
+        #     if char == " ":
+        #         count=count+1
+                    
+        # print("number of spaces in text :", count)
+
+# Write a program to check whether two lists share no common elements.
+# list1=[int(x) for x in input("Enter values of 1st list seperated by space: ").split()]
+# list2=[int(x) for x in input("Enter values of 2nd list seperated by space: ").split()]
+
+    # if set(list1).isdisjoint(list2):
+    #     print("The lists have no common elements.")
+    # else:
+    #     print("The lists share at least one common element.")
+#or using loop
+    # common=0;
+    # for item in list1 :
+    #     if item in list2 :
+    #           common=common+1
+        
+    # if common > 0:
+    #      print(f"List  have {common} common values")
+    # else:
+    #      print("List dont have common values")
+
+#or 
+# common_elements = set(list1) & set(list2)
+
+# if not common_elements:
+#     print("Lists don't have common values")
+# else:
+#     print(f"Lists have {len(common_elements)} common values: {common_elements}")
+
+
+#  Given a list, print all elements that appear more than once in the list.
+    # list1=[int(x) for x in input("Enter values of 1st list seperated by space: ").split()]
+    # seen=set()
+    # duplicates=set()
+    # for item in list1 :
+    #     if item in seen:
+    #         duplicates.add(item)
+    #     else :
+    #         seen.add(item)
+    # print("Duplicates are :",duplicates)
+
+# Ask the user for a string and print:
+# • All unique characters
+# • The count of unique characters
+          
+    # input_text=input("Enter a string : ")
+    # counts={}
+    # for char in input_text :
+    #     if char != " ":  # Skips spaces
+    #         counts[char] = counts.get(char,0)+1
+    # for char, count in counts.items():
+    #     print(f"{char}: {count}")
+
+   
+
 
